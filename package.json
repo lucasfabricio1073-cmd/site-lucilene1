@@ -1,0 +1,16 @@
+{
+  "name": "lucilene-sousa-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Site de divulgação de carros da Lucilene Sousa, Consultora Automotiva",
+  "scripts": {
+    "test": "node test/api.test.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
